@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — интернет-магазин электроники в Астрахани</title>
+    <meta name="description" content="TechStore — широкий ассортимент смартфонов, ноутбуков, бытовой техники и аксессуаров. Доставка по Астрахани. Акции и скидки!">
+    <meta name="keywords" content="электроника, смартфон, ноутбук, бытовая техника, купить, Астрахань, интернет-магазин, техника">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__container container">
+            <div class="header__logo">
+                <span class="header__logo-text">TechStore</span>
+            </div>
+            
+            <form class="header__search" action="/search" method="get">
+                <input class="header__search-input" type="text" placeholder="Поиск товаров..." name="q">
+                <button class="header__search-button" type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+            
+            <div class="header__actions">
+                <a href="#" class="header__action-link">
+                    <i class="fas fa-user"></i>
+                    <span>Войти</span>
+                </a>
+                <a href="#" class="header__action-link header__action-link--cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Корзина</span>
+                    <span class="header__cart-count">0</span>
+                </a>
+            </div>
+            <button class="header__burger" id="burgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav class="header__nav nav">
+            <div class="nav__container container">
+                <ul class="nav__list" id="navList">
+                    <li class="nav__item"><a href="#" class="nav__link"><i class="fas fa-mobile-alt"></i> Смартфоны</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link"><i class="fas fa-laptop"></i> Ноутбуки</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link"><i class="fas fa-tv"></i> Телевизоры</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link"><i class="fas fa-tshirt"></i> Бытовая техника</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link"><i class="fas fa-headphones"></i> Аксессуары</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link nav__link--sale"><i class="fas fa-fire"></i> Акции</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <section class="slider">
+            <div class="slider__container container">
+                <div class="slider__wrapper">
+                    <div class="slider__item slider__item--active">
+                        <div class="slider__content">
+                            <h2 class="slider__title">Скидки на смартфоны до 30%</h2>
+                            <p class="slider__description">Только в феврале! Самые популярные модели по лучшим ценам</p>
+                            <a href="#" class="slider__button">Подробнее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider__dots">
+                    <span class="slider__dot slider__dot--active"></span>
+                    <span class="slider__dot"></span>
+                    <span class="slider__dot"></span>
+                </div>
+            </div>
+        </section>
+        <section class="categories">
+            <div class="categories__container container">
+                <h2 class="categories__title section-title">Популярные категории</h2>
+                <div class="categories__grid">
+                    <a href="#" class="categories__card">
+                        <div class="categories__icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="categories__name">Смартфоны</h3>
+                        <p class="categories__count">156 товаров</p>
+                    </a>
+                    <a href="#" class="categories__card">
+                        <div class="categories__icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3 class="categories__name">Ноутбуки</h3>
+                        <p class="categories__count">89 товаров</p>
+                    </a>
+                    <a href="#" class="categories__card">
+                        <div class="categories__icon">
+                            <i class="fas fa-tv"></i>
+                        </div>
+                        <h3 class="categories__name">Телевизоры</h3>
+                        <p class="categories__count">47 товаров</p>
+                    </a>
+                    <a href="#" class="categories__card">
+                        <div class="categories__icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3 class="categories__name">Бытовая техника</h3>
+                        <p class="categories__count">124 товара</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+        <section class="products">
+            <div class="products__container container">
+                <div class="products__header">
+                    <h2 class="products__title section-title">Хиты продаж</h2>
+                    <a href="#" class="products__view-all">Смотреть все <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="products__grid">
+                    <div class="product-card">
+                        <div class="product-card__badge product-card__badge--hit">Хит</div>
+                        <div class="product-card__image">
+                            <img src="images/phone.jpg" alt="iPhone 15">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Phone 15 128GB</h3>
+                            <div class="product-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="product-card__reviews">(124 отзыва)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="product-card__current-price">79 990 ₽</span>
+                                <span class="product-card__old-price">89 990 ₽</span>
+                            </div>
+                            <div class="product-card__actions">
+                                <button class="product-card__buy-btn">Купить</button>
+                                <button class="product-card__fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-card__badge product-card__badge--sale">-20%</div>
+                        <div class="product-card__image">
+                            <img src="images/laptop.jpg" alt="MacBook Pro">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">MacBook Pro 14"</h3>
+                            <div class="product-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="product-card__reviews">(87 отзывов)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="product-card__current-price">149 990 ₽</span>
+                                <span class="product-card__old-price">189 990 ₽</span>
+                            </div>
+                            <div class="product-card__actions">
+                                <button class="product-card__buy-btn">Купить</button>
+                                <button class="product-card__fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-card__image">
+                            <img src="images/samsung.jpg" alt="Samsung TV">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Samsung QLED 65"</h3>
+                            <div class="product-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span class="product-card__reviews">(56 отзывов)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="product-card__current-price">89 990 ₽</span>
+                            </div>
+                            <div class="product-card__actions">
+                                <button class="product-card__buy-btn">Купить</button>
+                                <button class="product-card__fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-card__badge product-card__badge--new">Новинка</div>
+                        <div class="product-card__image">
+                            <img src="images/sony-headphones.jpg" alt="Sony Headphones">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Sony WH-1000XM5</h3>
+                            <div class="product-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="product-card__reviews">(203 отзыва)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="product-card__current-price">29 990 ₽</span>
+                            </div>
+                            <div class="product-card__actions">
+                                <button class="product-card__buy-btn">Купить</button>
+                                <button class="product-card__fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <div class="features__container container">
+                <div class="features__grid">
+                    <div class="features__item">
+                        <div class="features__icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 class="features__title">Бесплатная доставка</h3>
+                        <p class="features__text">При заказе от 10 000 ₽</p>
+                    </div>
+                    <div class="features__item">
+                        <div class="features__icon">
+                            <i class="fas fa-undo-alt"></i>
+                        </div>
+                        <h3 class="features__title">Возврат 30 дней</h3>
+                        <p class="features__text">Без проблем и вопросов</p>
+                    </div>
+                    <div class="features__item">
+                        <div class="features__icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3 class="features__title">Удобная оплата</h3>
+                        <p class="features__text">Картой, наличными, рассрочка</p>
+                    </div>
+                    <div class="features__item">
+                        <div class="features__icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="features__title">Гарантия качества</h3>
+                        <p class="features__text">Официальная гарантия</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="blog">
+            <div class="blog__container container">
+                <div class="blog__header">
+                    <h2 class="blog__title section-title">Полезные статьи</h2>
+                    <a href="#" class="blog__view-all">Все статьи <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="blog__grid">
+                    <article class="blog-card">
+                        <img src="images/phone.jpg" alt="Как выбрать смартфон" class="blog-card__image">
+                        <div class="blog-card__content">
+                            <span class="blog-card__date">15 февраля 2024</span>
+                            <h3 class="blog-card__title">Как выбрать смартфон в 2026 году</h3>
+                            <p class="blog-card__excerpt">Советы по выбору процессора, камеры и батареи...</p>
+                            <a href="#" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <img src="images/samsung.jpg" alt="Уход за техникой" class="blog-card__image">
+                        <div class="blog-card__content">
+                            <span class="blog-card__date">10 февраля 2024</span>
+                            <h3 class="blog-card__title">Правильный уход за бытовой техникой</h3>
+                            <p class="blog-card__excerpt">Продлеваем срок службы холодильников и стиральных машин...</p>
+                            <a href="#" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <img src="images/laptop.jpg" alt="Игровые ноутбуки" class="blog-card__image">
+                        <div class="blog-card__content">
+                            <span class="blog-card__date">5 февраля 2024</span>
+                            <h3 class="blog-card__title">Топ-5 игровых ноутбуков</h3>
+                            <p class="blog-card__excerpt">Лучшие модели для игр в 2024 году...</p>
+                            <a href="#" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__grid">
+                <div class="footer__column">
+                    <div class="footer__logo">
+                        <span>TechStore</span>
+                    </div>
+                    <p class="footer__about">Интернет-магазин электроники с широким ассортиментом и быстрой доставкой по Астрахани.</p>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Информация</h3>
+                    <ul class="footer__list">
+                        <li class="footer__item"><a href="#" class="footer__link">О магазине</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Доставка и оплата</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Гарантия и возврат</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Контакты</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Каталог</h3>
+                    <ul class="footer__list">
+                        <li class="footer__item"><a href="#" class="footer__link">Смартфоны</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Ноутбуки</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Телевизоры</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Бытовая техника</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Аксессуары</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li class="footer__item"><i class="fas fa-phone"></i> +7 (123) 456-78-90</li>
+                        <li class="footer__item"><i class="fas fa-envelope"></i> info@techstore.ru</li>
+                        <li class="footer__item"><i class="fas fa-map-marker-alt"></i> г. Астрахань, ул. Советская, 15</li>
+                        <li class="footer__item"><i class="fas fa-clock"></i> Пн-Вс: 9:00 - 21:00</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('burgerBtn').addEventListener('click', function() {
+            document.getElementById('navList').classList.toggle('nav__list--active');
+        });
+    </script>
+</body>
+</html>
